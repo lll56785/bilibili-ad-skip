@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         B站跳广告-高能波形版
+// @name         B站跳广告
 // @namespace    http://tampermonkey.net/
 // @version      12.0.0
-// @description  B站视频内广告自动跳过：空降报点 +（明确感谢该时间 | 附近≥3条广告词/纯问号 | 两条相近空降报点）任一门槛即跳，起点取点赞最高的报点。无面板无波形
+// @description  B站视频内广告自动跳过：空降报点 +（明确感谢该时间 | 附近≥3条广告词/纯问号 | 两条相近空降报点）任一门槛即跳，起点取点赞最高的报点。
 // @author       WorkBuddy
 // @match        https://www.bilibili.com/video/*
 // @match        https://www.bilibili.com/bangumi/play/*
